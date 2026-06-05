@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "ohos-module-entry": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/src/main",
+        "RESOURCES_PATH": [
+          "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/src/main/resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/outputs/default",
+          "INTERMEDIA_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates",
+          "JS_ASSETS_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader_out/default",
+          "JS_LITE_ASSETS_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader_out_lite/default",
+          "RES_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/res/default",
+          "RES_PROFILE_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/res/default/resources/base/profile",
+          "ETS_SUPER_VISUAL_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/cache/default/default@CompileArkTS/esmodule",
+          "JS_SUPER_VISUAL_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/cache/default/default@CompileJS/jsbundle",
+          "WORKER_LOADER": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader/default/loader.json",
+          "MANIFEST_JSON": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/manifest/default",
+          "OUTPUT_METADATA_JSON": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/hap_metadata/default/output_metadata.json",
+          "SOURCE_MAP_DIR": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/source_map/default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/src/ohosTest",
+        "RESOURCES_PATH": [
+          "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/src/ohosTest/resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/outputs/ohosTest",
+          "INTERMEDIA_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates",
+          "JS_ASSETS_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader_out/ohosTest",
+          "JS_LITE_ASSETS_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader_out_lite/ohosTest",
+          "RES_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/res/ohosTest",
+          "RES_PROFILE_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/res/ohosTest/resources/base/profile",
+          "ETS_SUPER_VISUAL_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/cache/ohosTest/ohosTest@OhosTestCompileArkTS/esmodule",
+          "JS_SUPER_VISUAL_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/cache/ohosTest/ohosTest@OhosTestCompileJS/jsbundle",
+          "WORKER_LOADER": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/loader/ohosTest/loader.json",
+          "MANIFEST_JSON": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/manifest/ohosTest",
+          "OUTPUT_METADATA_JSON": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/hap_metadata/ohosTest/output_metadata.json",
+          "SOURCE_MAP_DIR": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/source_map/ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "externalNativeOptions": {
+          "path": "./src/main/cpp/CMakeLists.txt",
+          "arguments": "",
+          "cppFlags": ""
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "externalNativeOptions": {
+          "path": "./src/main/cpp/CMakeLists.txt",
+          "arguments": "",
+          "cppFlags": ""
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              }
+            }
+          },
+          "nativeLib": {
+            "debugSymbol": {
+              "strip": true,
+              "exclude": []
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-project": {
+    "SELECT_PRODUCT_NAME": "default",
+    "MODULE_BUILD_DIR": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/build",
+    "BUNDLE_NAME": "org.example.kotlin21demo",
+    "VERSION_CODE": 1000000,
+    "VERSION_NAME": "1.0.0",
+    "BUILD_PATH": {
+      "OUTPUT_PATH": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/build/outputs/default"
+    },
+    "MODULES": [
+      {
+        "name": "entry",
+        "srcPath": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default"
+            ]
+          }
+        ],
+        "belongProjectPath": "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp"
+      }
+    ],
+    "PROFILE_OPT": {
+      "app": {
+        "signingConfigs": [
+          {
+            "name": "default",
+            "type": "HarmonyOS",
+            "material": {
+              "certpath": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.cer",
+              "keyAlias": "debugKey",
+              "keyPassword": "0000001A0A0AE98707B6C78C8986E27DC201C6EE50D2C339B5DE51ED583F0827C48E1B2FFFF423EBA365",
+              "profile": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.p7b",
+              "signAlg": "SHA256withECDSA",
+              "storeFile": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.p12",
+              "storePassword": "0000001AB495D90147D2AEF97FB7013F533BA5621076AAADFE4C87820E08696401B954E738E29DF304A3"
+            }
+          }
+        ],
+        "products": [
+          {
+            "name": "default",
+            "signingConfig": "default",
+            "compatibleSdkVersion": "5.0.3(15)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              }
+            }
+          }
+        ],
+        "buildModeSet": [
+          {
+            "name": "debug"
+          },
+          {
+            "name": "release"
+          }
+        ]
+      },
+      "modules": [
+        {
+          "name": "entry",
+          "srcPath": "./entry",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CONFIG_PROPERTIES": {
+      "enableSignTask": true,
+      "skipNativeIncremental": false,
+      "hvigor.keepDependency": true
+    },
+    "OVERALL_PROJECT_PATHS": [
+      "/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp"
+    ],
+    "BUILD_CACHE_DIR": ""
+  }
+}

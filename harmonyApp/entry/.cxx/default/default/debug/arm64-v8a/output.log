@@ -1,0 +1,4 @@
+ninja: Entering directory `/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/.cxx/default/default/debug/arm64-v8a'
+[1/2] Building CXX object CMakeFiles/entry.dir/napi_init.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[2/2] Linking CXX shared library /Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/cmake/default/obj/arm64-v8a/libentry.so

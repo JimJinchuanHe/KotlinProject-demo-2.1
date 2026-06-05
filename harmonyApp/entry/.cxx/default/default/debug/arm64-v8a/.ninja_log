@@ -1,0 +1,10 @@
+# ninja log v6
+5	13	1780658176305341524	clean	c55f32eb48221927
+6	251	1780658113921472817	CMakeFiles/entry.dir/napi_init.cpp.o	a6bbf7577c9dc55e
+251	416	1780658114166518578	/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/cmake/default/obj/arm64-v8a/libentry.so	1ad114ec72f9132f
+4	61	1780658184777806474	CMakeFiles/entry.dir/napi_init.cpp.o	a6bbf7577c9dc55e
+62	119	1780658184836058795	/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/cmake/default/obj/arm64-v8a/libentry.so	1ad114ec72f9132f
+14	219	1780658244086416696	CMakeFiles/entry.dir/napi_init.cpp.o	a6bbf7577c9dc55e
+219	422	1780658244291735204	/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/cmake/default/obj/arm64-v8a/libentry.so	1ad114ec72f9132f
+1	182	1780658405655010314	CMakeFiles/entry.dir/napi_init.cpp.o	a6bbf7577c9dc55e
+182	325	1780658405836116941	/Users/bytedance/work/kotlin_jinchuan/2.1/KotlinProject-demo/harmonyApp/entry/build/default/intermediates/cmake/default/obj/arm64-v8a/libentry.so	1ad114ec72f9132f

@@ -1,0 +1,64 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "MODULE_TYPE": "entry",
+        "INCREMENTAL_TASKS": {
+          "BUILD_NATIVE_WITH_CMAKE": true,
+          "COMPILE_ARKTS": true
+        },
+        "IS_INCREMENTAL_MODULE": true
+      }
+    ],
+    "NATIVE_COMPILER": "Default",
+    "IS_FULL_BUILD": false,
+    "BUILD_MODE": "debug"
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf": {
+        "CreateModuleInfo": 179208,
+        "ConfigureCmake": 12967500,
+        "PreCheckSyscap": 263917,
+        "ProcessIntegratedHsp": 323625,
+        "BuildNativeWithCmake": 4323041,
+        "SyscapTransform": 619459,
+        "GeneratePkgContextInfo": 24213167,
+        "ProcessRouterMap": 813709,
+        "ProcessShareConfig": 775583,
+        "ProcessStartupConfig": 695250,
+        "GenerateLoaderJson": 3145416,
+        "BuildJS": 668792,
+        "BuildNativeWithNinja": 363239917,
+        "ProcessLibs": 25034583,
+        "DoNativeStrip": 77437625,
+        "CacheNativeLibs": 1730792,
+        "CompileArkTS": 444344583,
+        "ProcessCompiledResources": 177167,
+        "PackageHap": 20255625,
+        "PackingCheck": 2690250,
+        "SignHap": 141777250,
+        "CollectDebugSymbol": 233250,
+        "assembleHap": 66459
+      }
+    },
+    "APIS": [
+      "getProperty"
+    ],
+    "CONFIG_EXPERIMENT": {
+      "ENABLE_MODULE_SKIP": false,
+      "ENABLE_CPP_FUNCTION_LEVEL_INCREMENTAL": false
+    },
+    "CONFIG_PROPERTIES": {},
+    "TOTAL_TIME": 772219042,
+    "BUILD_ID": "202606051920055080"
+  }
+}

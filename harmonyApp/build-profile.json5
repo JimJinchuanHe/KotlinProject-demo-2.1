@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A0A0AE98707B6C78C8986E27DC201C6EE50D2C339B5DE51ED583F0827C48E1B2FFFF423EBA365",
+          "profile": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/bytedance/.ohos/config/default_harmonyApp_JcHCa-91B64O-2z9uHx0_bR3_dG6wcCBoidu34gUqYA=.p12",
+          "storePassword": "0000001AB495D90147D2AEF97FB7013F533BA5621076AAADFE4C87820E08696401B954E738E29DF304A3"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.3(15)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
