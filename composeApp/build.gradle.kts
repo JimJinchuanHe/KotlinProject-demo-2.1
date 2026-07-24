@@ -5,8 +5,18 @@ plugins {
 kotlin {
     ohosArm64 {
         binaries.sharedLib {
-            baseName = "kn"
-            linkerOpts("-soname=libkn.so")
+            baseName = "runtime"
+            // freeCompilerArgs += "-Xbinary=printModule=true"
+            freeCompilerArgs += "-Xbinary=emitRuntime=true"
+            // freeCompilerArgs += "-Xbinary=emitStdlib=true"
+            // freeCompilerArgs += "-Xbinary=runtimeName=runtime"
+            // freeCompilerArgs += "-Xbinary=stdlibName=std"
+            // freeCompilerArgs += "-Xbinary=moduleIncludes={kn:[KotlinProject-demo:composeApp]}"
+            // freeCompilerArgs += "-Xbinary=outputModule=kn"
+            freeCompilerArgs += "-Xbinary=latin1Strings=true"
+            freeCompilerArgs += "-Xbinary=forceExportInternalSymbolNames=[kfun:kotlin.collections.asSequence\$\$inlined\$Sequence\$1.iterator#internal;kfun:kotlin.text.\$init_global#internal]"
+            freeCompilerArgs += "-Xdisable-phases=VerifyBitcode"
+            // freeCompilerArgs += "-Xbinary=autoLink=true"
         }
     }
 

@@ -1,5 +1,7 @@
 package org.example.project
 
 fun demoMessage(): String {
-    return Greeting().greet()
+    return "KMP OHOS Demo - ${getPlatform().name}"
 }
+
+fun platformName(): String = getPlatform().name
